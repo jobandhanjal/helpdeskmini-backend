@@ -1,0 +1,7 @@
+/help-desk-mini-venv
+/lib
+/Scripts
+/.env
+/alembic.ini
+/include
+/alembic
